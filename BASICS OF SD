@@ -1,0 +1,14 @@
+DESKTOP VS CLOUD
+
+CLOUD-set of computers/desktop  ex-(AWS)
+
+horizontal-more machines     vertical-big machine
+load balance require         single point failure
+slow    ipc                     fast ipc
+scaleswell                   hardware limit
+
+real world both are used 
+things we check resilient
+                scalable
+                consistent
+
