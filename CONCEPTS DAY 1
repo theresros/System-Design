@@ -1,0 +1,23 @@
+VERTICAL SCALING
+
+PREPOCESSING
+
+BACKUP SERVER
+
+HORIZONTAL SCALING
+
+MICROSERVICES
+
+LOAD BALANCING
+
+LOW LEVEL DESIGN
+
+
+Memory Trick
+Vertical Scaling → Upgrade one server
+Horizontal Scaling → Add more servers
+Preprocessing → Prepare data
+Backup Server → Emergency copy
+Microservices → Small independent services
+Load Balancing → Distribute traffic
+Low-Level Design → Detailed coding plan
