@@ -1,0 +1,92 @@
+HTTP AND HTTPS
+
+When you browse the internet, every website you visit communicates with your device using a protocol. Two of the most common ones are HTTP (Hypertext Transfer Protocol) and HTTPS (Hypertext Transfer Protocol Secure).
+EX:
+Think of HTTP as a regular postal service delivering letters without an envelope. Anyone along the way can read them. HTTPS, on the other hand, is like sending those same letters sealed inside a locked envelope. Only the sender and receiver can understand the contents. This difference makes HTTPS the modern standard, especially when dealing with sensitive information like passwords, online payments, and personal data.
+HTTP--like routers, ISPs, or hackers on the network can read what’s written on it because it’s all in plain text. PORT--80
+HTTPS-- It is an extension of HTTP with added security through encryption.  Even if attackers intercept it, they only see scrambled content. PORT--443
+
+WHY CHOOSE 
+Data Security: HTTPS encrypts your data using SSL/TLS.
+Analogy: It’s like sending a letter inside a sealed envelope instead of on a postcard. Only the intended receiver can read it.
+User Trust: Browsers display a padlock symbol for HTTPS sites, signaling safety to users.
+Analogy: Imagine walking into a shop with a visible security guard; you immediately feel safer.
+Protection from Hackers: With HTTP, attackers can intercept and modify the data. HTTPS prevents man-in-the-middle attacks.
+Analogy: Like installing CCTV cameras in your home—hackers know it’s not worth breaking in.
+Better Search Engine Ranking: Google and other search engines boost HTTPS websites in results.
+Analogy: It’s like having a VIP pass that gets you to the front of the line in search rankings.
+Compliance with Standards: Many regulations (like GDPR and PCI-DSS) require encryption for handling sensitive data.
+Analogy: Just like wearing a helmet is mandatory for bikers, encryption is mandatory for secure websites.
+Improved Performance: Modern HTTPS supports HTTP/2, which allows faster loading through multiplexing and header compression.
+Analogy: Think of it like switching from a single-lane road (HTTP) to a multi-lane highway (HTTPS).
+
+TCP MODEL
+(ATNDP) APPLICATION TRANSPORT NETWORK DATA PHYSICAL
+
+| Layer       | Data Unit                      | Main Function                            | Example Protocols                |
+| ----------- | ------------------------------ | ---------------------------------------- | -------------------------------- |
+| Application | Data                           | User services                            | HTTP, HTTPS, DNS, FTP, SMTP, SSH |
+| Transport   | Segment (TCP) / Datagram (UDP) | End-to-end communication                 | TCP, UDP                         |
+| Network     | Packet                         | Routing and logical addressing           | IP, ICMP, ARP                    |
+| Data Link   | Frame                          | Framing, MAC addressing, error detection | Ethernet, PPP                    |
+| Physical    | Bits                           | Signal transmission                      | Copper, Fiber, Wi-Fi             |
+
+r browser (ie. Chrome, Firefox, Safari, etc) 
+A webpage is basically a text file 
+
+{SERVER }
+ex:
+You open Netflix.
+Browser sends request.
+Web server receives it.
+Application server checks your account.
+Database server returns movie information.
+Application server prepares the response.
+Web server sends it back to your browser.
+
+User
+   │
+   ▼
+Web Server
+   │
+   ▼
+Application Server
+   │
+   ▼
+Database Server
+
+{IP ADDRESS}
+
+Your Laptop
+(IP: 192.168.1.10)
+
+        │ Request
+        ▼
+
+Google Server
+(IP: 142.250.xxx.xxx)
+
+        │ Response
+        ▼
+
+Your Laptop
+
+{Protocols for Delivery}
+
+A protocol is a set of rules that defines how data is transmitted over a network.
+The two most common transport protocols are:
+TCP
+UDP
+
+TCP VS UDP
+
+| Feature         | TCP                    | UDP                                |
+| --------------- | ---------------------- | ---------------------------------- |
+| Connection      | Connection-oriented    | Connectionless                     |
+| Reliability     | Reliable               | Unreliable (best effort)           |
+| Error checking  | Yes                    | Basic checksum only (no recovery)  |
+| Packet ordering | Yes                    | No                                 |
+| Retransmission  | Yes                    | No                                 |
+| Speed           | Slower                 | Faster                             |
+| Overhead        | Higher                 | Lower                              |
+| Examples        | HTTP, HTTPS, FTP, SMTP | Video streaming, Gaming, VoIP, DNS |
